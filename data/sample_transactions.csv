@@ -1,0 +1,7 @@
+date,type,amount,category,description
+2025-08-01,income,2000.00,salary,August paycheck
+2025-08-02,expense,650.00,rent,August rent
+2025-08-03,expense,120.50,groceries,weekly groceries
+2025-08-05,expense,45.00,transport,gas
+2025-08-10,expense,30.00,coffee,coffees
+2025-08-15,income,200.00,freelance,logo design
